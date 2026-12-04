@@ -46,3 +46,15 @@ jobs:
           push: true
           tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:qwen25-v1
 
+
+      - name: Build and Push Llama Image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile.llama
+          push: true
+          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:llama32-v1
+          
+
+          
+
