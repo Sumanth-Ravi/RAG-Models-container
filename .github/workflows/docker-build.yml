@@ -63,5 +63,16 @@ jobs:
           file: ./Dockerfile.gemma
           push: true
           tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:gemma3-v1
-          
+
+
+      - name: Build and Push SmolLM Image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile.smollm
+          push: true
+          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:smollm2-v1
+
+
+
 
