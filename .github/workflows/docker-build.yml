@@ -36,7 +36,7 @@ jobs:
           context: .
           file: ./Dockerfile.tinyllama
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:instruct-v1
+          tags: ghcr.io/sumanth-ravi/rag-models-container:instruct-v1
 
           
       - name: Build and Push Qwen Image
@@ -45,7 +45,7 @@ jobs:
           context: .
           file: ./Dockerfile.qwen
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:qwen25-v1
+          tags: ghcr.io/sumanth-ravi/rag-models-container:qwen25-v1
 
 
       - name: Build and Push Llama Image
@@ -54,7 +54,7 @@ jobs:
           context: .
           file: ./Dockerfile.llama
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:llama32-v1
+          tags: ghcr.io/sumanth-ravi/rag-models-container:llama32-v1
           
      
       - name: Build and Push Gemma Image
@@ -63,7 +63,7 @@ jobs:
           context: .
           file: ./Dockerfile.gemma
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:gemma3-v1
+          tags: ghcr.io/sumanth-ravi/rag-models-container:gemma3-v1
 
 
       - name: Build and Push SmolLM Image
@@ -72,7 +72,7 @@ jobs:
           context: .
           file: ./Dockerfile.smollm
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:smollm2-v1
+          tags: ghcr.io/sumanth-ravi/rag-models-container:smollm2-v1
 
 
 
