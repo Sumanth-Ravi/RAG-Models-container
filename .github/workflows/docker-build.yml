@@ -55,6 +55,13 @@ jobs:
           push: true
           tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:llama32-v1
           
-
+     
+      - name: Build and Push Gemma Image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile.gemma
+          push: true
+          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:gemma3-v1
           
 
