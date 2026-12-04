@@ -35,4 +35,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:latest
+          tags: ghcr.io/sumanth-ravi/tinyllama-custom-container:instruct-v1
